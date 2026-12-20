@@ -65,9 +65,9 @@ npm install
 Create a `.env file` in the backend repo
 
 - Paste this in and edit with your specific database url and jwt secret 
-DATABASE_URL=postgresql://<user>:<password>@<host>:5432/<database>
-JWT_SECRET=<your_long_random_secret_string>
-PORT=3000
+- DATABASE_URL=postgresql://<user>:<password>@<host>:5432/<database>
+- JWT_SECRET=<your_long_random_secret_string>
+- PORT=3000
 
 Run `npm start` in terminal
 
